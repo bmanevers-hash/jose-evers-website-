@@ -1,0 +1,1823 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jose Evers | Marketingstrategie, Branding &amp; Positionering</title>
+    <meta
+      name="description"
+      content="Professionele informatiepagina over Jose Evers, marketing- en merkstrateeg met ervaring in branding, communicatie, positionering en commerciële strategie."
+    />
+    <style>
+      :root {
+        --blue: #0066cc;
+        --shark: #000000;
+        --athens: #ffffff;
+        --white: #ffffff;
+        --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        color: var(--shark);
+        background: var(--athens);
+        overflow-x: hidden;
+        font-family:
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          system-ui,
+          sans-serif;
+        line-height: 1.5;
+        text-rendering: geometricPrecision;
+      }
+
+      body::selection {
+        color: var(--white);
+        background: var(--blue);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      .page {
+        overflow-x: hidden;
+        background: var(--athens);
+      }
+
+      .container {
+        width: min(1120px, calc(100% - 40px));
+        margin-inline: auto;
+      }
+
+      .scroll-progress {
+        position: fixed;
+        z-index: 80;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        transform-origin: left;
+        transform: scaleX(0);
+        background: var(--blue);
+      }
+
+      .nav {
+        position: fixed;
+        z-index: 70;
+        top: 0;
+        left: 0;
+        right: 0;
+        color: var(--white);
+        transition:
+          background 0.35s var(--ease),
+          color 0.35s var(--ease);
+      }
+
+      .nav.is-scrolled {
+        color: var(--shark);
+        background: var(--white);
+        backdrop-filter: blur(22px);
+      }
+
+      .nav-inner {
+        width: min(1180px, calc(100% - 32px));
+        min-height: 68px;
+        margin-inline: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        font-weight: 760;
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 34px;
+        height: 34px;
+        place-items: center;
+        border-radius: 999px;
+        background: var(--white);
+        color: var(--shark);
+        font-weight: 800;
+      }
+
+      .nav.is-scrolled .brand-mark {
+        color: var(--white);
+        background: var(--shark);
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        font-size: 0.92rem;
+        opacity: 0.88;
+      }
+
+      .nav-links a {
+        transition: color 0.25s var(--ease);
+      }
+
+      .nav-links a:hover {
+        color: var(--blue);
+      }
+
+      .hero {
+        min-height: 100svh;
+        display: grid;
+        align-items: center;
+        padding: 128px 0 72px;
+        color: var(--white);
+        background: var(--shark);
+        position: relative;
+        isolation: isolate;
+      }
+
+      .hero::after {
+        content: none;
+      }
+
+      .hero-transition {
+        position: relative;
+        z-index: 4;
+        height: 74px;
+        margin-top: -72px;
+        border-radius: 44px 44px 0 0;
+        background: var(--white);
+      }
+
+      .hero-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 620px) minmax(420px, 1fr);
+        gap: clamp(56px, 7vw, 132px);
+        align-items: center;
+      }
+
+      .hero-copy {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        max-width: 620px;
+        min-width: 0;
+        min-height: 560px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        overflow: visible;
+      }
+
+      .eyebrow {
+        margin: 0 0 22px;
+        color: var(--blue);
+        font-size: 0.8rem;
+        font-weight: 780;
+        text-transform: uppercase;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1,
+      h2,
+      h3 {
+        letter-spacing: 0;
+      }
+
+      h1 {
+        width: 100%;
+        max-width: 620px;
+        margin-bottom: 28px;
+        font-size: clamp(2.9rem, 4.35vw, 4.35rem);
+        font-weight: 780;
+        line-height: 1;
+        min-height: 3.2em;
+        overflow-wrap: normal;
+      }
+
+      h2 {
+        margin-bottom: 24px;
+        font-size: clamp(2.45rem, 5vw, 5.35rem);
+        font-weight: 780;
+        line-height: 1;
+      }
+
+      h3 {
+        margin-bottom: 12px;
+        font-size: 1.16rem;
+        font-weight: 760;
+      }
+
+      .hero-lead,
+      .lead {
+        max-width: 760px;
+        margin-bottom: 0;
+        color: var(--shark);
+        font-size: clamp(1.08rem, 2vw, 1.35rem);
+      }
+
+      .hero-lead {
+        color: var(--white);
+      }
+
+      .type-wrap {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-height: 1.08em;
+        overflow: visible;
+        white-space: nowrap;
+        font-size: 0.88em;
+      }
+
+      .type-line {
+        display: inline;
+        min-width: 0;
+        max-width: 100%;
+        color: var(--blue);
+      }
+
+      .cursor {
+        display: inline-block;
+        width: 0.64em;
+        margin-left: 0.08em;
+        color: var(--blue);
+        animation: blink 0.9s steps(2, start) infinite;
+      }
+
+      @keyframes blink {
+        0%,
+        45% {
+          opacity: 1;
+        }
+        46%,
+        100% {
+          opacity: 0;
+        }
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 36px;
+      }
+
+      .button {
+        display: inline-flex;
+        min-height: 48px;
+        align-items: center;
+        justify-content: center;
+        padding: 0 22px;
+        border-radius: 999px;
+        font-weight: 730;
+        transition:
+          transform 0.25s var(--ease),
+          background 0.25s var(--ease),
+          color 0.25s var(--ease);
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+      }
+
+      .button-primary {
+        color: var(--white);
+        background: var(--blue);
+      }
+
+      .button-secondary {
+        color: var(--shark);
+        background: var(--white);
+      }
+
+      .button-outline {
+        color: var(--white);
+        box-shadow: inset 0 0 0 1px var(--white);
+      }
+
+      .hero-note {
+        margin-top: 34px;
+        max-width: 660px;
+        color: var(--white);
+        font-size: 0.98rem;
+      }
+
+      .hero-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        margin-top: 54px;
+        color: var(--white);
+        font-size: 0.92rem;
+        font-weight: 680;
+      }
+
+      .hero-footer a {
+        color: var(--blue);
+      }
+
+      .hero-footer span {
+        color: var(--white);
+      }
+
+      .hero-visual {
+        position: relative;
+        z-index: 1;
+        min-width: 0;
+        min-height: 560px;
+        overflow: hidden;
+        border-radius: 36px;
+      }
+
+      .portrait-stage {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        border-radius: 36px;
+        background: var(--shark);
+        transform: translateZ(0);
+      }
+
+      .portrait-stage img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center center;
+        filter: contrast(1.04);
+      }
+
+      .story-section {
+        min-height: 92svh;
+        display: grid;
+        align-items: center;
+        padding: 110px 0;
+        background: var(--athens);
+      }
+
+      .story-section.white {
+        background: var(--white);
+      }
+
+      .photo-story {
+        padding-top: 88px;
+      }
+
+      .photo-layout {
+        display: grid;
+        grid-template-columns: minmax(260px, 500px) minmax(0, 1fr);
+        gap: clamp(24px, 4vw, 54px);
+        align-items: center;
+        margin-top: 52px;
+      }
+
+      .photo-panel {
+        position: relative;
+        overflow: hidden;
+        border-radius: 34px;
+        background: var(--shark);
+      }
+
+      .photo-panel.large {
+        min-height: 0;
+      }
+
+      .photo-panel.portrait-photo {
+        width: min(500px, 100%);
+        aspect-ratio: 1 / 1;
+        justify-self: center;
+      }
+
+      .photo-panel.small {
+        min-height: 268px;
+      }
+
+      .photo-panel img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+        filter: contrast(1.04);
+        transition: transform 1s var(--ease), filter 0.8s var(--ease);
+      }
+
+      .photo-panel:hover img {
+        transform: scale(1.035);
+        filter: contrast(1.04);
+      }
+
+      .photo-panel.portrait-photo:hover img {
+        transform: none;
+      }
+
+      .photo-stack {
+        display: grid;
+        gap: 22px;
+      }
+
+      .photo-caption {
+        display: grid;
+        align-content: end;
+        min-height: 268px;
+        padding: 30px;
+        border-radius: 34px;
+        color: var(--shark);
+        background: var(--white);
+      }
+
+      .photo-caption p {
+        margin: 0;
+        color: var(--shark);
+        font-size: clamp(1.55rem, 3vw, 3.1rem);
+        font-weight: 760;
+        line-height: 1.06;
+      }
+
+      .story-section.dark {
+        color: var(--white);
+        background: var(--shark);
+      }
+
+      .story-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+        gap: 84px;
+        align-items: start;
+      }
+
+      .chapter {
+        position: sticky;
+        top: 112px;
+      }
+
+      .intro-section .chapter {
+        position: static;
+      }
+
+      .chapter-number {
+        display: block;
+        margin-bottom: 22px;
+        color: var(--blue);
+        font-weight: 820;
+      }
+
+      .story-copy {
+        display: grid;
+        gap: 30px;
+      }
+
+      .story-copy p {
+        margin-bottom: 0;
+        color: var(--shark);
+        font-size: clamp(1.14rem, 2vw, 1.48rem);
+      }
+
+      .dark .story-copy p,
+      .dark .lead {
+        color: var(--white);
+      }
+
+      .quiet-list {
+        display: grid;
+        gap: 22px;
+        margin-top: 10px;
+      }
+
+      .quiet-row {
+        display: grid;
+        grid-template-columns: 132px 1fr;
+        gap: 28px;
+        padding: 24px 0;
+        border-top: 1px solid rgba(29, 29, 31, 0.12);
+      }
+
+      .quiet-row:last-child {
+        border-bottom: 1px solid rgba(29, 29, 31, 0.12);
+      }
+
+      .quiet-row strong {
+        color: var(--blue);
+      }
+
+      .quiet-row p {
+        margin: 0;
+        color: var(--shark);
+      }
+
+      .immersive {
+        min-height: 130svh;
+        display: grid;
+        align-items: center;
+        padding: 120px 0;
+        color: var(--white);
+        background: var(--shark);
+        perspective: 1200px;
+      }
+
+      .scroll-frame {
+        max-width: 1020px;
+        margin-inline: auto;
+      }
+
+      .frame-title {
+        max-width: 900px;
+        margin: 0 auto 52px;
+        text-align: center;
+      }
+
+      .frame-device {
+        width: min(940px, 100%);
+        margin-inline: auto;
+        padding: 12px;
+        border-radius: 34px;
+        background: var(--shark);
+        box-shadow: 0 60px 120px rgba(29, 29, 31, 0.48);
+        transform: rotateX(var(--device-rotate, 12deg)) scale(var(--device-scale, 0.94));
+        transform-origin: center bottom;
+        transition: transform 0.16s linear;
+      }
+
+      .frame-screen {
+        min-height: 430px;
+        overflow: hidden;
+        border-radius: 24px;
+        color: var(--shark);
+        background: var(--athens);
+      }
+
+      .screen-layout {
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        min-height: 430px;
+      }
+
+      .screen-image {
+        min-height: 430px;
+        background: var(--shark);
+      }
+
+      .screen-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+        filter: contrast(1.06);
+      }
+
+      .screen-word {
+        display: grid;
+        align-content: center;
+        gap: 18px;
+        min-height: 430px;
+        padding: clamp(28px, 5vw, 52px);
+        color: var(--white);
+        background: var(--shark);
+      }
+
+      .screen-word span {
+        color: var(--blue);
+        font-weight: 820;
+        text-transform: uppercase;
+      }
+
+      .screen-word strong {
+        display: block;
+        max-width: 8ch;
+        font-size: clamp(3rem, 8vw, 7rem);
+        font-weight: 820;
+        line-height: 0.88;
+      }
+
+      .screen-copy {
+        display: grid;
+        align-content: center;
+        gap: 18px;
+        padding: clamp(28px, 5vw, 60px);
+      }
+
+      .screen-copy h3 {
+        margin: 0;
+        font-size: clamp(2rem, 4vw, 4rem);
+        line-height: 1;
+      }
+
+      .screen-copy p {
+        margin: 0;
+        color: var(--shark);
+        font-size: 1.08rem;
+      }
+
+      .pill-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 8px;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        min-height: 34px;
+        padding: 0 13px;
+        border-radius: 999px;
+        color: var(--white);
+        background: var(--blue);
+        font-size: 0.84rem;
+        font-weight: 720;
+      }
+
+      .focus-strip {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1px;
+        margin-top: 60px;
+        background: rgba(29, 29, 31, 0.12);
+      }
+
+      .focus-item {
+        min-height: 220px;
+        padding: 30px;
+        background: var(--athens);
+      }
+
+      .focus-item strong {
+        display: block;
+        margin-bottom: 16px;
+        color: var(--blue);
+      }
+
+      .focus-item p {
+        margin: 0;
+        color: var(--shark);
+      }
+
+      .timeline {
+        display: grid;
+        gap: 0;
+        margin-top: 44px;
+      }
+
+      .timeline-row {
+        display: grid;
+        grid-template-columns: 150px 250px 1fr;
+        gap: 40px;
+        padding: 28px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.16);
+      }
+
+      .timeline-date {
+        color: var(--blue);
+        font-weight: 820;
+      }
+
+      .timeline-row:last-child {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      }
+
+      .timeline-row strong {
+        color: var(--white);
+      }
+
+      .timeline-row p {
+        margin: 0;
+        color: var(--white);
+      }
+
+      .case-flow {
+        display: grid;
+        gap: 0;
+        margin-top: 52px;
+      }
+
+      .logo-wall {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 1px;
+        margin-top: 56px;
+        background: rgba(29, 29, 31, 0.12);
+      }
+
+      .logo-tile {
+        min-height: 132px;
+        display: grid;
+        place-items: center;
+        padding: 22px;
+        background: var(--white);
+      }
+
+      .logo-tile img {
+        max-width: 150px;
+        max-height: 56px;
+        object-fit: contain;
+      }
+
+      .logo-type {
+        color: var(--shark);
+        font-size: clamp(1rem, 1.8vw, 1.55rem);
+        font-weight: 830;
+        line-height: 1;
+        text-align: center;
+      }
+
+      .logo-type.small {
+        font-size: clamp(0.88rem, 1.4vw, 1.15rem);
+      }
+
+      .case-row {
+        display: grid;
+        grid-template-columns: 0.75fr 1.25fr;
+        gap: 42px;
+        padding: 32px 0;
+        border-top: 1px solid rgba(29, 29, 31, 0.12);
+      }
+
+      .case-row:last-child {
+        border-bottom: 1px solid rgba(29, 29, 31, 0.12);
+      }
+
+      .case-row strong {
+        color: var(--shark);
+        font-size: 1.32rem;
+      }
+
+      .case-row p {
+        margin: 0;
+        color: var(--shark);
+      }
+
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1px;
+        margin-top: 46px;
+        background: rgba(29, 29, 31, 0.12);
+      }
+
+      .metric {
+        padding: 30px;
+        background: var(--white);
+      }
+
+      .metric strong {
+        display: block;
+        margin-bottom: 8px;
+        color: var(--blue);
+        font-size: 2rem;
+        line-height: 1;
+      }
+
+      .metric span {
+        color: var(--shark);
+      }
+
+      .article-line {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 28px 0;
+        border-top: 1px solid rgba(29, 29, 31, 0.12);
+      }
+
+      .article-line:last-child {
+        border-bottom: 1px solid rgba(29, 29, 31, 0.12);
+      }
+
+      .article-line h3 {
+        margin: 0;
+        font-size: clamp(1.25rem, 2.2vw, 2rem);
+      }
+
+      .article-line span {
+        color: var(--blue);
+        font-weight: 780;
+      }
+
+      .recommendation-panel {
+        display: block;
+      }
+
+      .recommendation-photo {
+        margin-top: 46px;
+        min-height: 0;
+        aspect-ratio: 16 / 8;
+        overflow: hidden;
+        border-radius: 36px;
+        background: var(--shark);
+      }
+
+      .recommendation-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 72% center;
+        filter: contrast(1.05);
+      }
+
+      .recommendation-content {
+        display: grid;
+        align-content: start;
+        max-width: 890px;
+      }
+
+      .conversation-note {
+        margin: 0;
+        color: var(--shark);
+        font-size: clamp(1.28rem, 2.2vw, 2.15rem);
+        font-weight: 720;
+        line-height: 1.13;
+      }
+
+      .recommendation-body {
+        display: grid;
+        grid-template-columns: minmax(240px, 0.76fr) minmax(0, 1.24fr);
+        gap: clamp(34px, 5vw, 64px);
+        align-items: start;
+        margin-top: 46px;
+      }
+
+      .quote-list {
+        display: grid;
+        gap: 0;
+        margin-top: 0;
+      }
+
+      .quote-item {
+        padding: 30px 0;
+        border-top: 1px solid rgba(29, 29, 31, 0.14);
+      }
+
+      .quote-item:last-child {
+        border-bottom: 1px solid rgba(29, 29, 31, 0.14);
+      }
+
+      .quote-item blockquote {
+        position: relative;
+        margin: 0;
+        padding-left: 34px;
+        color: var(--shark);
+        font-size: clamp(1.25rem, 2.2vw, 2rem);
+        font-weight: 650;
+        line-height: 1.2;
+      }
+
+      .quote-item blockquote::before {
+        content: "“";
+        position: absolute;
+        left: 0;
+        top: -0.16em;
+        color: var(--blue);
+        font-size: 1.6em;
+        line-height: 1;
+      }
+
+      .quote-item blockquote::after {
+        content: "”";
+        color: var(--blue);
+      }
+
+      .quote-item cite {
+        display: block;
+        margin-top: 16px;
+        color: var(--shark);
+        font-style: normal;
+        font-weight: 760;
+      }
+
+      .quote-item span {
+        display: block;
+        margin-top: 4px;
+        color: var(--shark);
+      }
+
+      .youtube-note {
+        grid-column: 2;
+        margin-top: 38px;
+        padding: 28px;
+        border-radius: 28px;
+        color: var(--white);
+        background: var(--shark);
+      }
+
+      .youtube-note p {
+        color: var(--white);
+      }
+
+      .youtube-note .button {
+        margin-top: 16px;
+      }
+
+      .process-flow {
+        display: grid;
+        gap: 0;
+        margin-top: 54px;
+      }
+
+      .process-row {
+        display: grid;
+        grid-template-columns: 110px 0.72fr 1fr;
+        gap: 32px;
+        padding: 30px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.16);
+      }
+
+      .process-row:last-child {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      }
+
+      .process-row span {
+        color: var(--blue);
+        font-weight: 820;
+      }
+
+      .process-row h3 {
+        color: var(--white);
+      }
+
+      .process-row p {
+        margin: 0;
+        color: var(--white);
+      }
+
+      .contact-panel {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 34px;
+        align-items: end;
+      }
+
+      .contact-panel h2 {
+        max-width: 930px;
+      }
+
+      .footer {
+        padding: 34px 0;
+        background: var(--white);
+      }
+
+      .footer-inner {
+        display: flex;
+        justify-content: space-between;
+        gap: 28px;
+      }
+
+      .footer p {
+        margin: 6px 0 0;
+        color: var(--shark);
+        font-size: 0.9rem;
+      }
+
+      .footer a {
+        color: var(--blue);
+        font-weight: 760;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(34px);
+        transition:
+          opacity 0.9s var(--ease),
+          transform 0.9s var(--ease);
+      }
+
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .fade-sequence > * {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.82s var(--ease),
+          transform 0.82s var(--ease);
+      }
+
+      .fade-sequence.is-visible > * {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .fade-sequence.is-visible > *:nth-child(2) {
+        transition-delay: 0.08s;
+      }
+
+      .fade-sequence.is-visible > *:nth-child(3) {
+        transition-delay: 0.16s;
+      }
+
+      .fade-sequence.is-visible > *:nth-child(4) {
+        transition-delay: 0.24s;
+      }
+
+      .fade-sequence.is-visible > *:nth-child(5) {
+        transition-delay: 0.32s;
+      }
+
+      .fade-sequence.is-visible > *:nth-child(6) {
+        transition-delay: 0.4s;
+      }
+
+      .reveal-pair {
+        opacity: 0;
+        transform: translateY(34px);
+        transition:
+          opacity 0.9s var(--ease),
+          transform 0.9s var(--ease);
+      }
+
+      .reveal-pair.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .reveal-pair .story-copy p {
+        opacity: 0;
+        transform: translateY(18px);
+        transition:
+          opacity 0.75s var(--ease),
+          transform 0.75s var(--ease);
+      }
+
+      .reveal-pair.is-visible .story-copy p {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .reveal-pair.is-visible .story-copy p:nth-child(2) {
+        transition-delay: 0.09s;
+      }
+
+      .reveal-pair.is-visible .story-copy p:nth-child(3) {
+        transition-delay: 0.18s;
+      }
+
+      @media (max-width: 1180px) and (min-width: 981px) {
+        .hero-layout {
+          grid-template-columns: 1fr;
+        }
+
+        .hero-copy {
+          max-width: 760px;
+        }
+
+        .hero-visual {
+          width: 100%;
+          max-width: 760px;
+          min-height: 560px;
+        }
+      }
+
+      @media (max-width: 980px) {
+        .hero-layout,
+        .story-grid,
+        .screen-layout,
+        .contact-panel,
+        .photo-layout,
+        .recommendation-body {
+          grid-template-columns: 1fr;
+        }
+
+        .youtube-note {
+          grid-column: auto;
+        }
+
+        .chapter {
+          position: static;
+        }
+
+        .hero-visual {
+          min-height: 650px;
+        }
+
+        .hero-copy {
+          min-height: auto;
+          max-width: 760px;
+        }
+
+        .portrait-stage {
+          inset: 0 0 120px;
+        }
+
+        .hero-footer {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+
+        .focus-strip,
+        .metrics,
+        .logo-wall {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .recommendation-photo {
+          aspect-ratio: 16 / 10;
+        }
+
+        .photo-panel.large {
+          min-height: 460px;
+        }
+
+        .photo-panel.portrait-photo {
+          min-height: 0;
+          width: min(520px, 100%);
+        }
+
+        .timeline-row,
+        .case-row,
+        .process-row,
+        .quiet-row {
+          grid-template-columns: 1fr;
+          gap: 12px;
+        }
+
+      }
+
+      @media (max-width: 680px) {
+        .container {
+          width: min(100% - 28px, 1120px);
+        }
+
+        .nav-links {
+          display: none;
+        }
+
+        .hero {
+          padding-top: 104px;
+        }
+
+        .hero-visual {
+          min-height: 560px;
+        }
+
+        .portrait-stage {
+          border-radius: 28px;
+        }
+
+        h1 {
+          min-height: 3.55em;
+        }
+
+        .story-section,
+        .immersive {
+          min-height: auto;
+          padding: 82px 0;
+        }
+
+        .focus-strip,
+        .metrics,
+        .logo-wall {
+          grid-template-columns: 1fr;
+        }
+
+        .recommendation-photo,
+        .photo-panel.large,
+        .photo-panel.small {
+          min-height: 0;
+          border-radius: 26px;
+        }
+
+        .recommendation-photo {
+          aspect-ratio: 4 / 3;
+        }
+
+        .screen-copy {
+          padding: 28px;
+        }
+
+        .footer-inner {
+          flex-direction: column;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+
+        .reveal,
+        .fade-sequence > * {
+          opacity: 1;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="scroll-progress" data-progress></div>
+    <div class="page">
+      <header class="nav" data-nav>
+        <div class="nav-inner">
+          <a class="brand" href="#top" aria-label="Jose Evers">
+            <span class="brand-mark">J</span>
+            <span>Jose Evers</span>
+          </a>
+          <nav class="nav-links" aria-label="Hoofdnavigatie">
+            <a href="#verhaal">Verhaal</a>
+            <a href="#expertise">Expertise</a>
+            <a href="#achtergrond">Achtergrond</a>
+            <a href="#cases">Cases</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="container hero-layout">
+            <div class="hero-copy reveal">
+              <p class="eyebrow">Marketing- en merkstrateeg</p>
+              <h1>
+                Ik breng merken<br />
+                terug naar hun
+                <span class="type-wrap"><span class="type-line" data-typewriter></span><span class="cursor">_</span></span>
+              </h1>
+              <p class="hero-lead">
+                Ik help organisaties die voelen dat hun verhaal scherper kan. Niet met meer lawaai, maar met betere
+                keuzes: wat is de kern, waarom doet het ertoe en waarom zou iemand voor je kiezen?
+              </p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#verhaal">Lees het verhaal</a>
+                <a class="button button-secondary" href="#contact">Neem contact op</a>
+              </div>
+              <p class="hero-note">
+                Ik kijk naar merken met de blik van bureau, opdrachtgever en strateeg. Dat maakt het gesprek vaak snel
+                eerlijk.
+              </p>
+              <div class="hero-footer" aria-label="Hero details">
+                <a href="https://www.linkedin.com/in/joseevers/" target="_blank" rel="noreferrer">LinkedIn</a>
+                <span>Heemstede, Noord-Holland, Nederland</span>
+              </div>
+            </div>
+
+            <div class="hero-visual reveal" aria-label="Portret van Jose Evers">
+              <div class="portrait-stage">
+                <img src="assets/jose-evers-portrait.png" alt="Portret van Jose Evers" />
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="hero-transition" aria-hidden="true"></div>
+
+        <section class="story-section white intro-section" id="verhaal">
+          <div class="container story-grid reveal-pair">
+            <div class="chapter">
+              <span class="chapter-number">01</span>
+              <h2>Eerst de kern. Dan pas de middelen.</h2>
+            </div>
+            <div class="story-copy">
+              <p>
+                Ik kom vaak binnen wanneer er al veel ligt: campagnes, presentaties, plannen, meningen. Meestal is het
+                probleem niet dat er te weinig ideeën zijn. Het probleem is dat de richting nog niet rustig genoeg is.
+              </p>
+              <p>
+                Mijn werk is dan om terug te gaan naar de kern. Wat belooft het merk eigenlijk? Voor wie is dat relevant?
+                Welke keuze durft het merk wel te maken, en welke dus niet?
+              </p>
+              <p>
+                Die scherpte komt uit een loopbaan aan beide kanten van de tafel: bureau-ervaring bij Saatchi &amp;
+                Saatchi en DDB, en klantzijde bij Heineken International.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="story-section white photo-story" aria-label="Beeld van Jose Evers">
+          <div class="container">
+            <div class="reveal">
+              <span class="chapter-number">Beeld</span>
+              <h2>Strategie is mensenwerk.</h2>
+              <p class="lead">
+                Aan tafel wordt pas duidelijk waar een merk vastloopt. Soms zit het in taal. Soms in keuzes. Soms in
+                iets wat iedereen voelt, maar niemand hardop zegt.
+              </p>
+            </div>
+
+            <div class="photo-layout fade-sequence">
+              <figure class="photo-panel large portrait-photo">
+                <img src="assets/jose-evers-close.png" alt="Portret van Jose Evers" />
+              </figure>
+              <div class="photo-caption">
+                <p>
+                  Ik hou van strategie die gewoon aanvoelt. Geen dikke woorden om indruk te maken, maar een gedachte die
+                  blijft hangen omdat hij klopt.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="immersive" id="expertise" data-device-section>
+          <div class="container scroll-frame">
+            <div class="frame-title reveal">
+              <p class="eyebrow">Expertise</p>
+              <h2>Strategie wordt pas waardevol als mensen hem kunnen onthouden.</h2>
+              <p class="lead">
+                Daarom werk ik liever aan reductie dan aan versiering. Minder losse claims. Meer betekenis. Minder
+                ruis. Meer richting.
+              </p>
+            </div>
+
+            <div class="frame-device" data-device>
+              <div class="frame-screen">
+                <div class="screen-layout">
+                  <div class="screen-word" aria-label="Strategische kern">
+                    <span>Kern</span>
+                    <strong>Kiezen maakt vrij.</strong>
+                  </div>
+                  <div class="screen-copy">
+                    <span class="chapter-number">Van strategie naar voorkeur</span>
+                    <h3>Heldere keuzes. Betere communicatie.</h3>
+                    <p>
+                      Ik werk op het snijvlak van merkstrategie, positionering, marketingstrategie,
+                      communicatiestrategie, merkintroducties, interim advies en sparring met directie of management.
+                    </p>
+                    <div class="pill-row">
+                      <span class="pill">Merkstrategie</span>
+                      <span class="pill">Positionering</span>
+                      <span class="pill">Communicatie</span>
+                      <span class="pill">Commerciële koers</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="story-section white">
+          <div class="container">
+            <div class="reveal">
+              <span class="chapter-number">02</span>
+              <h2>Waar ik scherpte toevoeg.</h2>
+              <p class="lead">
+                Ik begin niet met een lijst diensten. Ik begin met vragen die een merk zonder omhaal moet kunnen
+                beantwoorden.
+              </p>
+            </div>
+
+            <div class="focus-strip fade-sequence">
+              <div class="focus-item">
+                <strong>Waar sta ik voor?</strong>
+                <p>Ik zoek de kern die houvast geeft aan keuzes, toon en gedrag.</p>
+              </div>
+              <div class="focus-item">
+                <strong>Waarom kiezen mensen hiervoor?</strong>
+                <p>Positionering gaat voor mij over relevant verschil, niet over harder roepen.</p>
+              </div>
+              <div class="focus-item">
+                <strong>Waar beweegt de markt naartoe?</strong>
+                <p>Marketingstrategie verbindt doelgroep, propositie, timing en commerciële richting.</p>
+              </div>
+              <div class="focus-item">
+                <strong>Hoe vertel ik het helder?</strong>
+                <p>Communicatie wordt sterker wanneer het verhaal eenvoudig genoeg is om te onthouden.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="story-section dark" id="achtergrond">
+          <div class="container">
+            <div class="reveal">
+              <span class="chapter-number">03</span>
+              <h2>Ik ken beide kanten van de tafel.</h2>
+              <p class="lead">
+                Bureauwerk heeft tempo, ideeën en lef. Klantzijde vraagt om draagvlak, timing en resultaat. Ik heb aan
+                beide kanten gezeten, en dat helpt om sneller tot de kern te komen.
+              </p>
+            </div>
+
+            <div class="timeline fade-sequence">
+              <div class="timeline-row">
+                <span class="timeline-date">Studie</span>
+                <strong>HEAO Communicatie</strong>
+                <p>Cum laude afgerond.</p>
+              </div>
+              <div class="timeline-row">
+                <span class="timeline-date">Reclamebureau</span>
+                <strong>Saatchi &amp; Saatchi</strong>
+                <p>Ervaring opgedaan in reclame, merkdenken en communicatie.</p>
+              </div>
+              <div class="timeline-row">
+                <span class="timeline-date">Reclamebureau</span>
+                <strong>DDB</strong>
+                <p>Gewerkt aan communicatie waar strategie en creativiteit bij elkaar komen.</p>
+              </div>
+              <div class="timeline-row">
+                <span class="timeline-date">Klantzijde</span>
+                <strong>Heineken International</strong>
+                <p>Gewerkt als international advertising manager en hoofd interactive marketing.</p>
+              </div>
+              <div class="timeline-row">
+                <span class="timeline-date">2001-2003</span>
+                <strong>Heineken University</strong>
+                <p>Program director voor communicatieopleidingen van Heineken University wereldwijd.</p>
+              </div>
+              <div class="timeline-row">
+                <span class="timeline-date">Strategisch advies</span>
+                <strong>XXS, gastcolleges en kennisdeling</strong>
+                <p>
+                  In openbare bronnen beschreven als strategy partner bij XXS. Ook worden gastcolleges aan de UVA en
+                  Erasmus Universiteit genoemd.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="story-section" id="cases">
+          <div class="container">
+            <div class="reveal">
+              <span class="chapter-number">04</span>
+              <h2>Merken, situaties en vraagstukken waar scherpte ertoe deed.</h2>
+              <p class="lead">
+                Ik heb door de jaren heen aan heel verschillende merken en vraagstukken gewerkt. Soms groot en
+                internationaal, soms juist compact en heel precies. Wat ze gemeen hebben: er moest iets helderder worden
+                voordat communicatie echt kon werken.
+              </p>
+            </div>
+
+            <div class="logo-wall fade-sequence" aria-label="Genoemde merken en organisaties">
+              <div class="logo-tile">
+                <img src="assets/logos/heineken.svg" alt="Heineken" />
+              </div>
+              <div class="logo-tile">
+                <span class="logo-type">Route Mobiel</span>
+              </div>
+              <div class="logo-tile">
+                <img src="assets/logos/anwb-real.svg" alt="ANWB" />
+              </div>
+              <div class="logo-tile">
+                <span class="logo-type">MARQT</span>
+              </div>
+              <div class="logo-tile">
+                <img src="assets/logos/tango.png" alt="Tango" />
+              </div>
+              <div class="logo-tile">
+                <img src="assets/logos/picnic.svg" alt="Picnic" />
+              </div>
+              <div class="logo-tile">
+                <span class="logo-type small">Het Buitenhof Reizen</span>
+              </div>
+              <div class="logo-tile">
+                <span class="logo-type">Interimpay</span>
+              </div>
+              <div class="logo-tile">
+                <span class="logo-type">Advitronics</span>
+              </div>
+              <div class="logo-tile">
+                <span class="logo-type small">AGE Scanner</span>
+              </div>
+            </div>
+
+            <div class="case-flow fade-sequence">
+              <div class="case-row">
+                <strong>Heineken International</strong>
+                <p>
+                  Aan klantzijde leerde ik hoe een groot merk beweegt: internationaal, commercieel en met veel mensen die
+                  allemaal hetzelfde verhaal moeten kunnen dragen.
+                </p>
+              </div>
+              <div class="case-row">
+                <strong>Route Mobiel versus ANWB</strong>
+                <p>
+                  Een klassiek challenger-vraagstuk: hoe maak je verschil voelbaar tegenover een naam die iedereen al
+                  kent?
+                </p>
+              </div>
+              <div class="case-row">
+                <strong>Marqt, Tango en Picnic</strong>
+                <p>
+                  Merken waarbij propositie, gemak, prijs, gedrag en voorkeur dicht op elkaar zitten. Daar wordt
+                  positionering meteen concreet.
+                </p>
+              </div>
+              <div class="case-row">
+                <strong>Buitenhof, Interimpay, Advitronics en AGE Scanner</strong>
+                <p>
+                  Trajecten waarin het vaak om één ding draait: een nieuw verhaal zo helder maken dat mensen sneller
+                  begrijpen waarom het relevant is.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="story-section white" id="visie">
+          <div class="container story-grid">
+            <div class="chapter reveal">
+              <span class="chapter-number">05</span>
+              <h2>Marketing begint voor mij bij richting.</h2>
+            </div>
+            <div class="quiet-list fade-sequence">
+              <div class="quiet-row">
+                <strong>Keuze</strong>
+                <p>Een sterk merk durft te kiezen. Wat wel. Wat niet. En waarom dat ertoe doet.</p>
+              </div>
+              <div class="quiet-row">
+                <strong>Betekenis</strong>
+                <p>Een USP is pas sterk als iemand aan de andere kant denkt: ja, precies daarom.</p>
+              </div>
+              <div class="quiet-row">
+                <strong>Voorkeur</strong>
+                <p>Branding bouwt herkenning, vertrouwen en uiteindelijk voorkeur. Dat vraagt tijd en consequent gedrag.</p>
+              </div>
+              <div class="quiet-row">
+                <strong>Vertaling</strong>
+                <p>Communicatie wordt pas licht wanneer strategie en propositie goed zitten.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="story-section" id="linkedin">
+          <div class="container">
+            <div class="reveal">
+              <span class="chapter-number">06</span>
+              <h2>Ik blijf kijken naar hoe het vak verandert.</h2>
+              <p class="lead">
+                Op LinkedIn deel ik observaties over marketing, branding, positionering en het reclamelandschap.
+              </p>
+            </div>
+
+            <div class="metrics fade-sequence" aria-label="LinkedIn-profielgegevens">
+              <div class="metric">
+                <strong>2.605</strong>
+                <span>volgers</span>
+              </div>
+              <div class="metric">
+                <strong>1.999</strong>
+                <span>bijdragen</span>
+              </div>
+              <div class="metric">
+                <strong>3</strong>
+                <span>zichtbare artikelen</span>
+              </div>
+              <div class="metric">
+                <strong>500+</strong>
+                <span>connecties</span>
+              </div>
+            </div>
+
+            <div class="case-flow fade-sequence">
+              <article class="article-line">
+                <h3>De wereldwijde trend in horeca: terug naar de smaak van rook en vuur</h3>
+                <span>Artikel</span>
+              </article>
+              <article class="article-line">
+                <h3>Beroemd maakt bemind</h3>
+                <span>Artikel</span>
+              </article>
+              <article class="article-line">
+                <h3>Heeft de USP z'n USP verloren?</h3>
+                <span>Artikel</span>
+              </article>
+            </div>
+
+            <div class="hero-actions reveal">
+              <a class="button button-primary" href="https://www.linkedin.com/in/joseevers/" target="_blank" rel="noreferrer">
+                Bekijk Jose op LinkedIn
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="story-section white" id="aanbevelingen">
+          <div class="container recommendation-panel">
+            <div class="recommendation-content reveal">
+              <span class="chapter-number">Aanbevelingen</span>
+              <h2>Wat anderen over mij zeggen.</h2>
+              <p class="lead">
+                Strategie is niet alleen denken. Het is ook samenwerken, luisteren, schuren, lachen en weer aanscherpen.
+                Deze aanbevelingen zeggen daar iets over.
+              </p>
+            </div>
+
+            <figure class="recommendation-photo reveal">
+              <img src="assets/jose-evers-interview.jpg" alt="Jose Evers in gesprek" />
+            </figure>
+
+            <div class="recommendation-body fade-sequence">
+              <p class="conversation-note">
+                Een scherpe strategie ontstaat zelden alleen achter een bureau. Het gebeurt in gesprek: waar iemand
+                aarzelt, waar iets schuurt, waar ineens een eenvoudige zin op tafel ligt.
+              </p>
+
+              <div class="quote-list">
+                <article class="quote-item">
+                  <blockquote>
+                    In mijn woordenboek staat Jose synoniem voor energie. Of hij nu achter de toetsen staat of voor zijn
+                    ideeën: alles wat hij doet, doet hij met volle overgave en heel veel liefde. Een plezier om naar te
+                    kijken. Maar nog veel leuker om mee samen te werken.
+                  </blockquote>
+                  <cite>Dymphna M.</cite>
+                  <span>Concept &amp; copy | DCVF</span>
+                </article>
+
+                <article class="quote-item">
+                  <blockquote>
+                    Jose has educated many Heineken Brand managers active in different markets all over the globe. His
+                    Brand Communication programs were appreciated with high evaluation scores. He is a true thought
+                    leader in his field of expertise. It has been enjoyable to work with him.
+                  </blockquote>
+                  <cite>Han van der Pool</cite>
+                  <span>Business Psychologist</span>
+                </article>
+              </div>
+
+              <div class="youtube-note">
+                <h3>Persoonlijke noot: Jose's Vintage Keys</h3>
+                <p>
+                  Naast merken en strategie is er muziek. Op Jose's Vintage Keys deel ik een andere liefde: toetsen,
+                  klank en het plezier van oude instrumenten. Niet als verkoopverhaal, gewoon als iets wat bij mij hoort.
+                </p>
+                <a class="button button-primary" href="https://www.youtube.com/@josesvintagekeys" target="_blank" rel="noreferrer">
+                  Bekijk Jose's Vintage Keys
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="story-section dark" id="werkwijze">
+          <div class="container">
+            <div class="reveal">
+              <span class="chapter-number">07</span>
+              <h2>Zo werk ik meestal.</h2>
+              <p class="lead">
+                Niet ingewikkelder maken dan nodig is. Eerst goed kijken, dan scherp kiezen, daarna pas vertalen naar
+                communicatie.
+              </p>
+            </div>
+
+            <div class="process-flow fade-sequence">
+              <div class="process-row">
+                <span>01</span>
+                <h3>Analyse</h3>
+                <p>Ik kijk naar merk, markt, doelgroep, concurrentie en bestaande communicatie.</p>
+              </div>
+              <div class="process-row">
+                <span>02</span>
+                <h3>Strategische kern</h3>
+                <p>Ik breng de essentie terug tot een heldere positionering en een paar keuzes die echt tellen.</p>
+              </div>
+              <div class="process-row">
+                <span>03</span>
+                <h3>Vertaling</h3>
+                <p>Daarna vertaal ik de strategie naar merkverhaal, propositie, campagne of communicatie-aanpak.</p>
+              </div>
+              <div class="process-row">
+                <span>04</span>
+                <h3>Sparring</h3>
+                <p>Ik blijf betrokken als adviseur, interim strateeg of sparringpartner als dat nodig is.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="story-section dark" id="contact">
+          <div class="container contact-panel">
+            <div class="reveal">
+              <span class="chapter-number">08</span>
+              <h2>Waar kan uw merk scherper worden?</h2>
+              <p class="lead">
+                Een goed gesprek begint vaak met één simpele vraag: waar loopt het verhaal nu vast?
+              </p>
+            </div>
+            <div class="hero-actions reveal">
+              <a class="button button-primary" href="https://www.linkedin.com/in/joseevers/" target="_blank" rel="noreferrer">
+                Neem contact op via LinkedIn
+              </a>
+              <a class="button button-outline" href="#top">Terug naar boven</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer-inner">
+          <div>
+            <strong>Jose Evers</strong>
+            <p>Marketingstrategie | Branding | Positionering | Communicatie</p>
+            <p>Gebaseerd op publiek beschikbare informatie en aangeleverde aanbevelingen.</p>
+          </div>
+          <a href="https://www.linkedin.com/in/joseevers/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      const nav = document.querySelector("[data-nav]");
+      const progress = document.querySelector("[data-progress]");
+      const revealItems = document.querySelectorAll(".reveal, .fade-sequence, .reveal-pair");
+      const typeTarget = document.querySelector("[data-typewriter]");
+      const deviceSection = document.querySelector("[data-device-section]");
+      const device = document.querySelector("[data-device]");
+
+      const typeTexts = ["positionering", "merkstrategie", "de kern", "scherpe keuzes"];
+      let typeTextIndex = 0;
+      let typeCharIndex = 0;
+      let isDeleting = false;
+
+      function updateChrome() {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? window.scrollY / max : 0;
+        progress.style.transform = `scaleX(${ratio})`;
+        nav.classList.toggle("is-scrolled", window.scrollY > 24);
+
+        if (deviceSection && device) {
+          const rect = deviceSection.getBoundingClientRect();
+          const total = rect.height - window.innerHeight;
+          const local = Math.min(Math.max(-rect.top / Math.max(total, 1), 0), 1);
+          const rotate = 14 - local * 14;
+          const scale = 0.92 + local * 0.08;
+          device.style.setProperty("--device-rotate", `${rotate}deg`);
+          device.style.setProperty("--device-scale", scale.toFixed(3));
+        }
+      }
+
+      function typeLoop() {
+        if (!typeTarget) return;
+        const current = typeTexts[typeTextIndex];
+        const nextText = isDeleting
+          ? current.slice(0, Math.max(typeCharIndex - 1, 0))
+          : current.slice(0, typeCharIndex + 1);
+
+        typeTarget.textContent = nextText;
+        typeCharIndex = nextText.length;
+
+        if (!isDeleting && typeCharIndex === current.length) {
+          setTimeout(() => {
+            isDeleting = true;
+            typeLoop();
+          }, 2400);
+          return;
+        }
+
+        if (isDeleting && typeCharIndex === 0) {
+          isDeleting = false;
+          typeTextIndex = (typeTextIndex + 1) % typeTexts.length;
+        }
+
+        setTimeout(typeLoop, isDeleting ? 70 : 115);
+      }
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) entry.target.classList.add("is-visible");
+          });
+        },
+        { threshold: 0.18 }
+      );
+
+      revealItems.forEach((item) => observer.observe(item));
+
+      document.querySelectorAll('a[href^="#"]').forEach((link) => {
+        link.addEventListener("click", (event) => {
+          const target = document.querySelector(link.getAttribute("href"));
+          if (!target) return;
+          event.preventDefault();
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+
+      updateChrome();
+      typeLoop();
+      window.addEventListener("scroll", updateChrome, { passive: true });
+      window.addEventListener("resize", updateChrome);
+    </script>
+  </body>
+</html>
